@@ -34,7 +34,7 @@ Specialized agents are **stateless** from the user's perspective; the supervisor
 ## Project layout
 
 ```
-examples/multiagent-patterns/supervisor/
+framework-examples/multiagent-patterns/supervisor/
 ├── README.md
 ├── pom.xml
 └── src/main/
@@ -68,13 +68,13 @@ export AI_DASHSCOPE_API_KEY=your-dashscope-api-key
 From the repo root:
 
 ```bash
-./mvnw -pl :supervisor -am -B package -DskipTests
+mvn -f framework-examples/multiagent-patterns/supervisor -B package -DskipTests
 ```
 
-Or from this directory (if the parent POM is available):
+Or from this directory:
 
 ```bash
-cd examples/multiagent-patterns/supervisor
+cd framework-examples/multiagent-patterns/supervisor
 mvn -B package -DskipTests
 ```
 
@@ -84,8 +84,8 @@ Default: the app starts **without** calling the model (no demo run):
 
 ```bash
 java -jar target/supervisor-0.0.1-SNAPSHOT.jar
-# or
-./mvnw -pl :supervisor spring-boot:run
+# or, from the same module directory
+mvn spring-boot:run
 ```
 
 To run the **two demo scenarios** on startup (same as in the reference doc):

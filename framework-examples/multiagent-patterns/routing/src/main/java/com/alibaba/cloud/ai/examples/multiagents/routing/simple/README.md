@@ -31,7 +31,7 @@ This example implements the **routing** multi-agent pattern with Spring AI Aliba
 ## Project layout
 
 ```
-examples/multiagents/routing/
+framework-examples/multiagent-patterns/routing/
 ├── README.md
 ├── pom.xml
 └── src/main/
@@ -70,13 +70,13 @@ export AI_DASHSCOPE_API_KEY=your-dashscope-api-key
 From the repo root:
 
 ```bash
-./mvnw -pl :routing -am -B package -DskipTests
+mvn -f framework-examples/multiagent-patterns/routing -B package -DskipTests
 ```
 
 Or from this directory:
 
 ```bash
-cd examples/multiagents/routing
+cd framework-examples/multiagent-patterns/routing
 mvn -B package -DskipTests
 ```
 
@@ -86,8 +86,8 @@ Default: the app starts **without** running the demo:
 
 ```bash
 java -jar target/routing-0.0.1-SNAPSHOT.jar
-# or
-./mvnw -pl :routing spring-boot:run
+# or, from the same module directory
+mvn spring-boot:run
 ```
 
 To run the **demo** on startup (one query: "How do I authenticate API requests?"):

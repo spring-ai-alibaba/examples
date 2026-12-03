@@ -12,14 +12,12 @@ parallel branch events. `AgentEventStreamingExample` shows an agent used as a
 node and as a delegated tool, a reactive tool's output and final result, and
 several projections from one execution.
 
-Both examples use scripted model responses. From the repository root, install
-the streaming APIs from the current checkout, then run the example entry points.
+Both examples use scripted model responses. Run the example entry points from the repository root.
 
 ```bash
-mvn -B -pl :spring-ai-alibaba-bom,:spring-ai-alibaba-studio -am -Dspringdoc.skip=true -DskipTests install
-mvn -B -f examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
+mvn -B -f framework-examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.documentation.graph.core.GraphEventStreamingExample
-mvn -B -f examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
+mvn -B -f framework-examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.documentation.framework.tutorials.AgentEventStreamingExample
 ```
 
@@ -30,12 +28,10 @@ responses. It traces budget-based fallback, reopens a file checkpoint and
 reads a scoped archive, then delegates an inventory case with an explicit
 state projection, deferred tools, Skills, and tenant-scoped memory.
 
-Run the focused tests from the repository root. The first command installs
-the APIs from the current checkout.
+Run the focused tests from the repository root.
 
 ```bash
-mvn -B -pl :spring-ai-alibaba-bom,:spring-ai-alibaba-agent-framework -am -DskipTests install
-mvn -B -f examples/documentation/pom.xml -Dtest=ContextManagementRecipesTest test
+mvn -B -f framework-examples/documentation/pom.xml -Dtest=ContextManagementRecipesTest test
 ```
 
 To run the recipes and print their results, use the application entry point.
@@ -43,7 +39,7 @@ The application creates a temporary directory for checkpoint and Store data.
 Set `-Dexec.args=/path/to/context-recipes` to use a specific directory.
 
 ```bash
-mvn -B -f examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
+mvn -B -f framework-examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
   -Dexec.cleanupDaemonThreads=false \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.documentation.framework.advanced.ContextManagementRecipes
 ```
@@ -53,7 +49,7 @@ mvn -B -f examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-pl
 Run the examples module tests from the repository root. They use local responses and require no model credentials.
 
 ```bash
-mvn -B -f examples/documentation/pom.xml test
+mvn -B -f framework-examples/documentation/pom.xml test
 ```
 
 The live DashScope examples read `AI_DASHSCOPE_API_KEY` from the environment.
@@ -62,12 +58,10 @@ The live DashScope examples read `AI_DASHSCOPE_API_KEY` from the environment.
 
 `ToolPermissionsExample` uses a scripted model and a temporary directory to
 show a permitted read, a denied read, and a write that runs after approval.
-It uses no model credentials. From the repository root, install the current
-framework and run the example.
+It uses no model credentials. Run the example from the repository root.
 
 ```bash
-mvn -B -pl :spring-ai-alibaba-bom,:spring-ai-alibaba-agent-framework -am -DskipTests install
-mvn -B -f examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
+mvn -B -f framework-examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
   -Dexec.cleanupDaemonThreads=false \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.documentation.framework.advanced.ToolPermissionsExample
 ```
@@ -90,12 +84,10 @@ coordinator then reads the first two archived pages.
 
 ### Run the repeatable acceptance scenario
 
-From the repository root, install the current framework from source and run the
-example test.
+Run the example test from the repository root.
 
 ```bash
-mvn -B -pl :spring-ai-alibaba-bom,:spring-ai-alibaba-agent-framework -am -DskipTests install
-mvn -B -f examples/documentation/pom.xml -Dtest=OpenAiContextManagementExampleTest test
+mvn -B -f framework-examples/documentation/pom.xml -Dtest=OpenAiContextManagementExampleTest test
 ```
 
 The test starts a loopback HTTP server with scripted Chat Completions responses.
@@ -114,7 +106,7 @@ deliberately small primary input cap of 128 tokens to exercise fallback. Set
 `OPENAI_PRIMARY_INPUT_LIMIT` to change that cap.
 
 ```bash
-mvn -B -f examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
+mvn -B -f framework-examples/documentation/pom.xml compile org.codehaus.mojo:exec-maven-plugin:3.6.3:java \
   -Dexec.cleanupDaemonThreads=false \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.documentation.framework.advanced.OpenAiContextManagementExample
 ```

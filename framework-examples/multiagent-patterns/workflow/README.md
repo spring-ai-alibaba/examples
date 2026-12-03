@@ -30,14 +30,14 @@ Flow: **Question → Agent (list_tables → get_schema → run_query) → Answer
 
 ## Run
 
-From the repository root (Maven installation is optional when using `mvnw`):
+From the repository root:
 
 ```bash
 # RAG agent
-./mvnw -f examples/multiagent-patterns/workflow spring-boot:run -Dspring-boot.run.arguments="--workflow.rag.enabled=true --workflow.runner.enabled=true"
+mvn -f framework-examples/multiagent-patterns/workflow spring-boot:run -Dspring-boot.run.arguments="--workflow.rag.enabled=true --workflow.runner.enabled=true"
 
 # SQL agent
-./mvnw -f examples/multiagent-patterns/workflow spring-boot:run -Dspring-boot.run.arguments="--workflow.sql.enabled=true --workflow.runner.enabled=true"
+mvn -f framework-examples/multiagent-patterns/workflow spring-boot:run -Dspring-boot.run.arguments="--workflow.sql.enabled=true --workflow.runner.enabled=true"
 ```
 
 Set `AI_DASHSCOPE_API_KEY` environment variable.

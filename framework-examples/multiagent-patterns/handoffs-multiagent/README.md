@@ -32,7 +32,7 @@ This module implements the **multiple agent subgraphs** handoffs pattern. Distin
 ## Project layout
 
 ```
-examples/multiagent-patterns/handoffs-multiagent/
+framework-examples/multiagent-patterns/handoffs-multiagent/
 ├── pom.xml
 ├── README.md
 └── src/main/
@@ -67,8 +67,8 @@ examples/multiagent-patterns/handoffs-multiagent/
 From the repo root or module directory:
 
 ```bash
-cd examples/multiagent-patterns/handoffs-multiagent
-./mvnw -B package -DskipTests
+cd framework-examples/multiagent-patterns/handoffs-multiagent
+mvn -B package -DskipTests
 ```
 
 ### Run the demo on startup
@@ -85,7 +85,7 @@ java -jar target/handoffs-multiagent-0.0.1-SNAPSHOT.jar
 Or run without the demo (app starts and waits for your own calls):
 
 ```bash
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
 
 ### Chat UI (recommended)
@@ -93,7 +93,7 @@ Or run without the demo (app starts and waits for your own calls):
 Start the app (without the runner), then open the built-in chat UI in your browser:
 
 ```bash
-./mvnw spring-boot:run
+mvn spring-boot:run
 # Open http://localhost:8080/chatui/index.html
 ```
 

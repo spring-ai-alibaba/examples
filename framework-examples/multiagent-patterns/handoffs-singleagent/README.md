@@ -32,7 +32,7 @@ This module implements the **handoffs (state machine)** pattern with a single ag
 ## Project layout
 
 ```
-examples/multiagent-patterns/handoffs-singleagent/
+framework-examples/multiagent-patterns/handoffs-singleagent/
 ├── pom.xml
 ├── README.md
 └── src/main/
@@ -63,8 +63,8 @@ examples/multiagent-patterns/handoffs-singleagent/
 From the repo root or module directory:
 
 ```bash
-cd examples/multiagent-patterns/handoffs-singleagent
-./mvnw -B package -DskipTests
+cd framework-examples/multiagent-patterns/handoffs-singleagent
+mvn -B package -DskipTests
 ```
 
 ### Run the application
@@ -74,7 +74,7 @@ Default: the app starts **without** running the demo:
 ```bash
 java -jar target/handoffs-singleagent-0.0.1-SNAPSHOT.jar
 # or
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
 
 ### Run the four-turn demo on startup

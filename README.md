@@ -14,6 +14,8 @@
 
 更详细的介绍请参阅每个子项目中的 README.md 和 [Spring AI Alibaba 官网](https://java2ai.com)。
 
+[框架示例](./framework-examples/)包含 16 个使用 Spring AI Alibaba 2.1.0.1 正式版的 Maven 项目，覆盖 Agent Framework、Graph Core、AgentScope、RAG 和多模态应用。
+
 ## 参与建设
 
 欢迎任何形式的代码贡献。

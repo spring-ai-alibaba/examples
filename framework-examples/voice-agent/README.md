@@ -65,7 +65,7 @@ User Audio → STT → LLM Agent → TTS → Audio Output
 
 ```bash
 export AI_DASHSCOPE_API_KEY=your-api-key
-./mvnw -pl examples/voice-agent spring-boot:run
+mvn -f framework-examples/voice-agent spring-boot:run
 ```
 
 ## API (WebSocket only)

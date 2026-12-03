@@ -1,10 +1,10 @@
 # AgentScope Multi-Agent Example
 
-This module implements the **multiple agent subgraphs handoffs** pattern (same logic as [handoffs-multiagent](../handoffs-multiagent)), with the support agent using **AgentScope** via `AgentScopeAgent`. Distinct sales and support agents exist as separate nodes in a StateGraph. Handoff tools navigate between agent nodes by updating `active_agent`, which the parent graph's conditional edges use for routing.
+This module implements the **multiple agent subgraphs handoffs** pattern (same logic as [handoffs-multiagent](../../multiagent-patterns/handoffs-multiagent)), with the support agent using **AgentScope** via `AgentScopeAgent`. Distinct sales and support agents exist as separate nodes in a StateGraph. Handoff tools navigate between agent nodes by updating `active_agent`, which the parent graph's conditional edges use for routing.
 
 Graph Engineering examples that use AgentScope Java have been moved to
 `../../graphengineering` so the handoff example stays focused on the handoff
-pattern. See `examples/graphengineering` for the RepoOps issue workflow where
+pattern. See `framework-examples/graphengineering` for the RepoOps issue workflow where
 Spring AI Alibaba owns orchestration and AgentScope Java implements business
 nodes.
 
@@ -62,7 +62,7 @@ See `UpdateExtraStateTool` for a full example that reads state and updates `extr
 ## Project layout
 
 ```
-examples/multiagent-patterns/agentscope/
+framework-examples/agentscope/handoffs/
 ├── pom.xml
 ├── README.md
 └── src/main/
@@ -95,18 +95,11 @@ examples/multiagent-patterns/agentscope/
 
 ### Build
 
-**Note:** This example depends on `spring-ai-alibaba-agent-framework` which includes AgentScope integration. If building from source, install the framework first:
+Build the example from the repository root:
 
 ```bash
-# From repo root - install agent-framework to local Maven repo
-./mvnw -pl spring-ai-alibaba-agent-framework -am -B install -DskipTests
-```
-
-Then build the example:
-
-```bash
-cd examples/multiagent-patterns/agentscope
-../../../../mvnw -B package -DskipTests
+cd framework-examples/agentscope/handoffs
+mvn -B package -DskipTests
 ```
 
 ### Run the demo on startup
@@ -115,13 +108,13 @@ Set `agentscope.runner.enabled=true` (in `application.yml` or env), then start t
 
 ```bash
 export AGENTSCOPE_RUNNER_ENABLED=true
-java -jar target/agentscope-0.0.1-SNAPSHOT.jar
+java -jar target/handoffs-0.0.1-SNAPSHOT.jar
 ```
 
 Or run without the demo (app starts and waits for your own calls):
 
 ```bash
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
 
 ### Chat UI (recommended)
@@ -129,7 +122,7 @@ Or run without the demo (app starts and waits for your own calls):
 Start the app, then open the built-in chat UI in your browser:
 
 ```bash
-./mvnw spring-boot:run
+mvn spring-boot:run
 # Open http://localhost:8080/chatui/index.html
 ```
 
@@ -155,5 +148,5 @@ result.messages().forEach(msg -> System.out.println(msg.getText()));
 
 ## Related
 
-- [handoffs-multiagent](../handoffs-multiagent) - Same pattern with both agents as Spring AI ReactAgent
+- [handoffs-multiagent](../../multiagent-patterns/handoffs-multiagent) - Same pattern with both agents as Spring AI ReactAgent
 - [AgentScope Java](https://java.agentscope.io/) - AgentScope framework documentation

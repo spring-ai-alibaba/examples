@@ -81,7 +81,7 @@ docker run --name nacos -d -p 8848:8848 -e MODE=standalone nacos/nacos-server:la
 ### 2) 启动应用
 
 ```bash
-./mvnw -q -f examples/documentation spring-boot:run
+mvn -q -f framework-examples/documentation spring-boot:run
 ```
 
 ### 3) 访问演示接口

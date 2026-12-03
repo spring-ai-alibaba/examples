@@ -14,6 +14,8 @@ This repository contains various Example module projects that demonstrate the us
 
 For more detailed introductions, please refer to the README.md of each subproject and the Spring AI Alibaba website.
 
+The 16 [framework examples](./framework-examples/) use Spring AI Alibaba 2.1.0.1 and cover Agent Framework, Graph Core, AgentScope, RAG and multimodal applications.
+
 ## How to Contribute
 
 We welcome contributions in any form.

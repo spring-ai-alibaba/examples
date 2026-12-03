@@ -23,7 +23,7 @@ This example demonstrates using **LlmRoutingAgent as a node** in a StateGraph, w
 ## Project layout
 
 ```
-examples/multiagents/routing-graph/
+framework-examples/multiagent-patterns/routing/
 ├── README.md
 ├── pom.xml
 └── src/main/
@@ -63,14 +63,14 @@ export AI_DASHSCOPE_API_KEY=your-dashscope-api-key
 From the repo root:
 
 ```bash
-./mvnw -pl :routing-graph -am -B package -DskipTests
+mvn -f framework-examples/multiagent-patterns/routing -Dstart-class=com.alibaba.cloud.ai.examples.multiagents.routing.graph.RoutingGraphApplication -B package -DskipTests
 ```
 
 Or from this directory:
 
 ```bash
-cd examples/multiagents/routing-graph
-mvn -B package -DskipTests
+cd framework-examples/multiagent-patterns/routing
+mvn -Dstart-class=com.alibaba.cloud.ai.examples.multiagents.routing.graph.RoutingGraphApplication -B package -DskipTests
 ```
 
 ### Run the application
@@ -78,9 +78,9 @@ mvn -B package -DskipTests
 Default: the app starts **without** running the demo:
 
 ```bash
-java -jar target/routing-graph-0.0.1-SNAPSHOT.jar
-# or
-./mvnw -pl :routing-graph spring-boot:run
+java -jar target/routing-0.0.1-SNAPSHOT.jar
+# or, from the same module directory
+mvn -Dstart-class=com.alibaba.cloud.ai.examples.multiagents.routing.graph.RoutingGraphApplication spring-boot:run
 ```
 
 To run the **demo** on startup:
@@ -120,5 +120,5 @@ System.out.println("Final answer: " + result.finalAnswer());
 
 ## References
 
-- [Subgraph as CompiledGraph](../../documentation/src/main/java/com/alibaba/cloud/ai/examples/documentation/graph/examples/SubgraphAsCompiledGraphExample.java) – agent as graph node.
+- [Subgraph as CompiledGraph](../../../../../../../../../../../../../documentation/src/main/java/com/alibaba/cloud/ai/examples/documentation/graph/examples/SubgraphAsCompiledGraphExample.java) – agent as graph node.
 - Spring AI Alibaba: LlmRoutingAgent, StateGraph, RoutingMergeNode, ReactAgent.

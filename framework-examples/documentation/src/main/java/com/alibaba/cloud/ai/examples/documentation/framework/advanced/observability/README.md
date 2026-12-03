@@ -30,9 +30,9 @@ export AI_DASHSCOPE_API_KEY=your-dashscope-api-key
 From the repository root:
 
 ```shell
-./mvnw -f examples/documentation/pom.xml spring-boot:run \
+mvn -f framework-examples/documentation/pom.xml spring-boot:run \
   -Plangfuse \
-  -Dspring-boot.run.main-class=com.alibaba.cloud.ai.examples.documentation.framework.advanced.observability.LangfuseObservabilityExample \
+  -Dstart-class=com.alibaba.cloud.ai.examples.documentation.framework.advanced.observability.LangfuseObservabilityExample \
   -Dspring-boot.run.arguments=--spring.config.name=application-langfuse
 ```
 

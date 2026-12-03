@@ -25,7 +25,7 @@ export BAILIAN_RAG_QUESTION='标准版设备的保修期是多久？'
 export BAILIAN_RAG_EVIDENCE='12 个月'
 export BAILIAN_RAG_INITIAL_QUERY='电子发票抬头和税号'
 
-mvn -B -f examples/bailian-rag/pom.xml compile exec:java
+mvn -B -f framework-examples/bailian-rag/pom.xml compile exec:java
 ```
 
 Set `BAILIAN_RAG_MODEL` to use another model that supports tool calling.
@@ -51,5 +51,5 @@ The tests exercise routing, the agent tool, and citation checks without
 requiring credentials.
 
 ```bash
-mvn -B -f examples/bailian-rag/pom.xml test
+mvn -B -f framework-examples/bailian-rag/pom.xml test
 ```

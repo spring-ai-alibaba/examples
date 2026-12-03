@@ -82,7 +82,7 @@ TaskToolsBuilder.builder()
 ```bash
 # From project root - run with interactive chat
 cd /path/to/spring-ai-alibaba
-AI_DASHSCOPE_API_KEY=your_key ./mvnw -f examples/multiagent-patterns/subagent/pom.xml spring-boot:run \
+AI_DASHSCOPE_API_KEY=your_key mvn -f framework-examples/multiagent-patterns/subagent/pom.xml spring-boot:run \
   -Dspring-boot.run.arguments="--subagent.run-interactive=true"
 ```
 
@@ -128,5 +128,4 @@ AssistantMessage response = orchestratorAgent.call(new UserMessage(
 
 ## Related
 
-- [subagents.md](../../../multiagents/subagents.md) - Subagent architecture documentation
-- [spring-ai-agent-utils subagent-demo](../../../multiagents/spring-ai-agent-utils/examples/subagent-demo) - Similar pattern with Spring AI community tools
+- [Subagent configuration](src/main/java/com/alibaba/cloud/ai/examples/multiagents/subagent/SubagentConfig.java) wires the orchestrator and its tools.

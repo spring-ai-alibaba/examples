@@ -162,14 +162,14 @@ flowchart LR
 ## Build
 
 ```bash
-cd examples/graphengineering
-../../mvnw -DskipTests compile
+cd framework-examples/graphengineering
+mvn -DskipTests compile
 ```
 
 ## Validate Topology Contract
 
 ```bash
-../../mvnw -DskipTests \
+mvn -DskipTests \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.graphengineering.AgentScopeRepoOpsIssueGraphExample \
   -Dexec.args=--validate-topology \
   org.codehaus.mojo:exec-maven-plugin:3.5.0:java
@@ -180,7 +180,7 @@ cd examples/graphengineering
 ```bash
 export AI_DASHSCOPE_API_KEY=your-api-key
 
-../../mvnw -DskipTests \
+mvn -DskipTests \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.graphengineering.AgentScopeRepoOpsIssueGraphExample \
   -Dexec.args=https://github.com/alibaba/spring-ai-alibaba/issues/4830 \
   org.codehaus.mojo:exec-maven-plugin:3.5.0:java
@@ -189,7 +189,7 @@ export AI_DASHSCOPE_API_KEY=your-api-key
 `AgentScopeRepoOpsIssueGraphExample` also accepts a local issue JSON file:
 
 ```bash
-../../mvnw -DskipTests \
+mvn -DskipTests \
   -Dexec.mainClass=com.alibaba.cloud.ai.examples.graphengineering.AgentScopeRepoOpsIssueGraphExample \
   -Dexec.args=src/main/resources/issues/bug_issue.json \
   org.codehaus.mojo:exec-maven-plugin:3.5.0:java

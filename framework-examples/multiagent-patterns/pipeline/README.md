@@ -10,7 +10,7 @@ Pipeline examples demonstrating **SequentialAgent**, **ParallelAgent**, and **Lo
 ## Run
 
 ```bash
-./mvnw spring-boot:run -pl examples/multiagent-patterns/pipeline
+mvn -f framework-examples/multiagent-patterns/pipeline spring-boot:run
 ```
 
 Then open http://localhost:8080/chatui/index.html to chat with the agents via Spring AI Alibaba Studio.

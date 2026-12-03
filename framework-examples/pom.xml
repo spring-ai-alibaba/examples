@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.alibaba.cloud.ai.examples</groupId>
+    <artifactId>framework-examples</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>Spring AI Alibaba Framework Examples</name>
+
+    <modules>
+        <module>agentscope/handoffs</module>
+        <module>bailian-rag</module>
+        <module>chatbot</module>
+        <module>deepresearch</module>
+        <module>documentation</module>
+        <module>graphengineering</module>
+        <module>multiagent-patterns/handoffs-multiagent</module>
+        <module>multiagent-patterns/handoffs-singleagent</module>
+        <module>multiagent-patterns/pipeline</module>
+        <module>multiagent-patterns/routing</module>
+        <module>multiagent-patterns/skills</module>
+        <module>multiagent-patterns/subagent</module>
+        <module>multiagent-patterns/supervisor</module>
+        <module>multiagent-patterns/workflow</module>
+        <module>multimodal</module>
+        <module>voice-agent</module>
+    </modules>
+</project>

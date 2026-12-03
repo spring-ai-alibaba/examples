@@ -32,6 +32,7 @@
 
 	<properties>
 		<java.version>17</java.version>
+		<start-class>com.alibaba.cloud.ai.examples.multiagents.routing.simple.RoutingApplication</start-class>
 		<spring-ai.version>2.1.0</spring-ai.version>
 		<spring-ai-alibaba.version>2.1.0.1</spring-ai-alibaba.version>
 		<spring-ai-alibaba-extensions.version>2.1.0.1</spring-ai-alibaba-extensions.version>
@@ -95,26 +96,4 @@
 		</plugins>
 	</build>
 
-	<repositories>
-		<repository>
-			<snapshots>
-				<enabled>false</enabled>
-			</snapshots>
-			<id>spring-milestones</id>
-			<name>Spring Milestones</name>
-			<url>https://repo.spring.io/milestone</url>
-		</repository>
-		<repository>
-			<releases>
-				<enabled>false</enabled>
-			</releases>
-			<snapshots>
-				<enabled>true</enabled>
-				<updatePolicy>always</updatePolicy>
-			</snapshots>
-			<id>sonatype-snapshots</id>
-			<name>Sonatype Snapshot Repository</name>
-			<url>https://oss.sonatype.org/content/repositories/snapshots</url>
-		</repository>
-	</repositories>
 </project>

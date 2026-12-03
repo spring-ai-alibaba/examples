@@ -25,13 +25,13 @@ export AI_DASHSCOPE_API_KEY=your_api_key
 
 ```bash
 # From project root
-./mvnw -f examples/multimodal/pom.xml spring-boot:run
+mvn -f framework-examples/multimodal/pom.xml spring-boot:run
 ```
 
 Or with explicit API key:
 
 ```bash
-AI_DASHSCOPE_API_KEY=your_key ./mvnw -f examples/multimodal/pom.xml spring-boot:run
+AI_DASHSCOPE_API_KEY=your_key mvn -f framework-examples/multimodal/pom.xml spring-boot:run
 ```
 
 ## Image workflows
@@ -43,7 +43,7 @@ Both routes accept the same multipart form. Use `agent` or `graph` for `mode`.
 ```bash
 mode=agent
 curl --fail-with-body --silent --show-error \
-  -F 'image=@examples/multimodal/src/main/resources/images/sample.png' \
+  -F 'image=@framework-examples/multimodal/src/main/resources/images/sample.png' \
   -F 'question=Describe the main objects and colors in the picture.' \
   -F 'createIllustration=true' \
   "http://localhost:8080/api/workflows/$mode" > workflow.json

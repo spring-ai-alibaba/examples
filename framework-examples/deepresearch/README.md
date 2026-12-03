@@ -17,9 +17,9 @@ export JINA_API_KEY=your_jina_api_key  # Optional
 
 ### Run the Agent
 
-1. **Run with Maven Wrapper** (run from the repository root; Maven installation is optional when using `mvnw`)
+1. **Run with Maven** from the repository root
 ```bash
-./mvnw -f examples/deepresearch spring-boot:run
+mvn -f framework-examples/deepresearch spring-boot:run
 ```
 
 2. **Run in IDE**
@@ -31,7 +31,7 @@ After the agent starts, open in your browser: **http://localhost:8080/chatui/ind
 
 
 <div style="border: 2px solid #999; display: inline-block;">
-  <img src="../../docs/imgs/agent-chat-ui.jpg" alt="architecture" style="max-width: 740px; display: block;" />
+  <img src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/5d208444972673bac910037e299e8e0a2712461c/docs/imgs/agent-chat-ui.jpg" alt="architecture" style="max-width: 740px; display: block;" />
 </div>
 
 

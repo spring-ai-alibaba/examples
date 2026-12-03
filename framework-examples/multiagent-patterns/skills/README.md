@@ -35,7 +35,7 @@ This example implements the **skills** (progressive disclosure) pattern with Spr
 ## Project layout
 
 ```
-examples/multiagents/skills/
+framework-examples/multiagent-patterns/skills/
 ├── README.md
 ├── pom.xml
 └── src/main/
@@ -71,13 +71,13 @@ export AI_DASHSCOPE_API_KEY=your-dashscope-api-key
 From the repo root:
 
 ```bash
-./mvnw -pl :skills -am -B package -DskipTests
+mvn -f framework-examples/multiagent-patterns/skills -B package -DskipTests
 ```
 
 Or from this directory:
 
 ```bash
-cd examples/multiagents/skills
+cd framework-examples/multiagent-patterns/skills
 mvn -B package -DskipTests
 ```
 
@@ -87,8 +87,8 @@ Default: the app starts **without** running the demo:
 
 ```bash
 java -jar target/skills-0.0.1-SNAPSHOT.jar
-# or
-./mvnw -pl :skills spring-boot:run
+# or, from the same module directory
+mvn spring-boot:run
 ```
 
 To run the **demo** on startup (one user query that should trigger `read_skill("sales_analytics")` and then generate a SQL query):

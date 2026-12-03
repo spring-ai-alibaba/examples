@@ -18,22 +18,22 @@ export AI_DASHSCOPE_API_KEY=your-api-key
 1. Download the code.
 
 ```shell
-git clone https://github.com/alibaba/spring-ai-alibaba.git
-cd spring-ai-alibaba
+git clone https://github.com/spring-ai-alibaba/examples.git
+cd examples
 ```
 
 2. Start the ChatBot.
 
 ```shell
 # Run from repository root.
-./mvnw -f examples/chatbot/pom.xml spring-boot:run
+mvn -f framework-examples/chatbot/pom.xml spring-boot:run
 ```
 
 3. Chat with ChatBot.
 Open the browser and visit [http://localhost:8080/chatui/index.html](http://localhost:8080/chatui/index.html) to chat with the ChatBot.
 
 <p align="center">
-    <img src="../../docs/imgs/chatbot-chat-ui.gif" alt="chatbot-ui" style="max-width: 740px; height: 508px" />
+    <img src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/5d208444972673bac910037e299e8e0a2712461c/docs/imgs/chatbot-chat-ui.gif" alt="chatbot-ui" style="max-width: 740px; height: 508px" />
 </p>
 
 ## More Examples
