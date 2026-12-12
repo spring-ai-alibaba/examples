@@ -2,6 +2,8 @@
 
 These examples use Spring AI Alibaba and Spring AI Alibaba Extensions 2.1.0.1, Spring AI 2.1.0, and Spring Boot 4.2.0. Each module resolves its framework dependencies from Maven Central and can be built independently with Maven and JDK 17 or later. [Spring AI Alibaba release](https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1)
 
+For AgentScope 2.x handoffs, graph engineering, and Durable tasks, see the [preview examples](preview/). They have a separate Maven build because they require development artifacts.
+
 From the repository root, build and test all 16 modules:
 
 ```sh

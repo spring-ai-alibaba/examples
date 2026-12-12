@@ -16,6 +16,8 @@ For more detailed introductions, please refer to the README.md of each subprojec
 
 The 16 [framework examples](./framework-examples/) use Spring AI Alibaba 2.1.0.1 and cover Agent Framework, Graph Core, AgentScope, RAG and multimodal applications.
 
+The [AgentScope 2.x preview examples](./framework-examples/preview/) cover handoffs, graph orchestration and Durable tasks in a separate build using development dependencies.
+
 ## How to Contribute
 
 We welcome contributions in any form.

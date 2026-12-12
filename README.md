@@ -16,6 +16,8 @@
 
 [框架示例](./framework-examples/)包含 16 个使用 Spring AI Alibaba 2.1.0.1 正式版的 Maven 项目，覆盖 Agent Framework、Graph Core、AgentScope、RAG 和多模态应用。
 
+[AgentScope 2.x 预览示例](./framework-examples/preview/)展示多智能体交接、图编排和 Durable 任务恢复，使用开发版依赖单独构建。
+
 ## 参与建设
 
 欢迎任何形式的代码贡献。
