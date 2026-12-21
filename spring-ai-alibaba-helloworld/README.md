@@ -345,7 +345,7 @@ spring:
 
 ```yaml
 server:
-  port: 8080
+  port: 18080
 
 spring:
   application:
