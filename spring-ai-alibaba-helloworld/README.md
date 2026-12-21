@@ -39,7 +39,7 @@ spring:
 mvn spring-boot:run
 ```
 
-应用将启动在 `http://localhost:8080`
+应用将启动在 `http://localhost:18080`
 
 ## 接口文档
 
@@ -64,11 +64,11 @@ mvn spring-boot:run
 
 **示例请求：**
 ```http
-GET http://localhost:8080/helloworld/simple/chat
+GET http://localhost:18080/helloworld/simple/chat
 ```
 
 ```bash
-curl -X GET http://localhost:8080/helloworld/simple/chat
+curl -X GET http://localhost:18080/helloworld/simple/chat
 ```
 
 **示例响应：**
@@ -101,11 +101,11 @@ curl -X GET http://localhost:8080/helloworld/simple/chat
 
 **示例请求：**
 ```http
-GET http://localhost:8080/helloworld/stream/chat
+GET http://localhost:18080/helloworld/stream/chat
 ```
 
 ```bash
-curl -N http://localhost:8080/helloworld/stream/chat
+curl -N http://localhost:18080/helloworld/stream/chat
 ```
 
 **示例响应：**
@@ -142,16 +142,16 @@ data: {"type":"END","message":"Stream completed"}
 
 **示例请求：**
 ```http
-GET http://localhost:8080/helloworld/advisor/chat/session123?message=你好，我叫小明
+GET http://localhost:18080/helloworld/advisor/chat/session123?message=你好，我叫小明
 ```
 
 ```bash
-curl -X GET "http://localhost:8080/helloworld/advisor/chat/session123?message=你好，我叫小明"
+curl -X GET "http://localhost:18080/helloworld/advisor/chat/session123?message=你好，我叫小明"
 ```
 
 **继续对话：**
 ```bash
-curl -X GET "http://localhost:8080/helloworld/advisor/chat/session123?message=你还记得我的名字吗？"
+curl -X GET "http://localhost:18080/helloworld/advisor/chat/session123?message=你还记得我的名字吗？"
 ```
 
 #### 4. newChat 方法
@@ -173,11 +173,11 @@ curl -X GET "http://localhost:8080/helloworld/advisor/chat/session123?message=�
 
 **示例请求：**
 ```http
-GET http://localhost:8080/helloworld/advisor/newChat?prompt=请写一首关于春天的诗&temperature=0.9
+GET http://localhost:18080/helloworld/advisor/newChat?prompt=请写一首关于春天的诗&temperature=0.9
 ```
 
 ```bash
-curl -X GET "http://localhost:8080/helloworld/advisor/newChat?prompt=请写一首关于春天的诗&temperature=0.9"
+curl -X GET "http://localhost:18080/helloworld/advisor/newChat?prompt=请写一首关于春天的诗&temperature=0.9"
 ```
 
 ## 技术实现
@@ -345,7 +345,7 @@ spring:
 
 ```yaml
 server:
-  port: 8080
+  port: 18080
 
 spring:
   application:
@@ -391,7 +391,7 @@ FROM openjdk:17-jdk-slim
 WORKDIR /app
 COPY target/spring-ai-alibaba-helloworld-*.jar app.jar
 
-EXPOSE 8080
+EXPOSE 18080
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
 ```
@@ -404,7 +404,7 @@ docker build -t spring-ai-helloworld .
 
 # 运行容器
 docker run -d \
-  -p 8080:8080 \
+  -p 18080:18080 \
   -e AI_DASHSCOPE_API_KEY=your_api_key \
   spring-ai-helloworld
 ```
@@ -418,7 +418,7 @@ services:
   app:
     build: .
     ports:
-      - "8080:8080"
+      - "18080:18080"
     environment:
       - AI_DASHSCOPE_API_KEY=${AI_DASHSCOPE_API_KEY}
       - SPRING_PROFILES_ACTIVE=prod
@@ -433,32 +433,32 @@ services:
 
 ```http
 ### 简单对话测试
-GET http://localhost:8080/helloworld/simple/chat
+GET http://localhost:18080/helloworld/simple/chat
 
 ### 流式对话测试
-GET http://localhost:8080/helloworld/stream/chat
+GET http://localhost:18080/helloworld/stream/chat
 
 ### 带记忆的对话测试
-GET http://localhost:8080/helloworld/advisor/chat/session123?message=你好
+GET http://localhost:18080/helloworld/advisor/chat/session123?message=你好
 
 ### 继续对话测试
-GET http://localhost:8080/helloworld/advisor/chat/session123?message=我刚才说了什么？
+GET http://localhost:18080/helloworld/advisor/chat/session123?message=我刚才说了什么？
 ```
 
 ### 2. 使用 curl 测试
 
 ```bash
 # 测试简单对话
-curl -X GET http://localhost:8080/helloworld/simple/chat
+curl -X GET http://localhost:18080/helloworld/simple/chat
 
 # 测试流式响应
-curl -N http://localhost:8080/helloworld/stream/chat
+curl -N http://localhost:18080/helloworld/stream/chat
 
 # 测试带记忆的对话
-curl -X GET "http://localhost:8080/helloworld/advisor/chat/test123?message=请记住我喜欢蓝色"
+curl -X GET "http://localhost:18080/helloworld/advisor/chat/test123?message=请记住我喜欢蓝色"
 
 # 验证记忆
-curl -X GET "http://localhost:8080/helloworld/advisor/chat/test123?message=我喜欢什么颜色？"
+curl -X GET "http://localhost:18080/helloworld/advisor/chat/test123?message=我喜欢什么颜色？"
 ```
 
 ### 3. 单元测试
